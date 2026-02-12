@@ -10,8 +10,5 @@
 	"name": "$MOD_NAME",
 	"version": "$MOD_VERSION",
 	"developer": "$MOD_DEVELOPER",
-	"description": "$MOD_DESCRIPTION",
-	"dependencies": {
-		"noahh.node-ids": ">=v1.20.0"
-	}
+	"description": "$MOD_DESCRIPTION"
 }
